@@ -2,7 +2,7 @@
 
 **File:** `cardiovascular_uk_studies.csv` (4,051 rows, one per registered study)
 
-**Source:** ClinicalTrials.gov public API v2, downloaded on **30 November 2026**. Query: condition "cardiovascular diseases" (the registry expands this to related conditions), at least one site in the United Kingdom. All study types and all statuses are included. Rebuild it with `python tools/build_snapshot.py`; the numbers will drift as the registry is updated.
+**Source:** ClinicalTrials.gov public API v2, downloaded on **30 November 2026**. Query: condition "cardiovascular diseases" (the registry expands this to related conditions), at least one site in the United Kingdom. All study types and all statuses are included. It is a frozen snapshot: the live registry will have moved on since.
 
 The data is shown **as the registry provides it**. Nothing has been cleaned or corrected.
 

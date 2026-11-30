@@ -46,6 +46,5 @@ Use `data/cardiovascular_uk_studies.csv` (4,051 real studies; column meanings in
 | `data/README.md` | What each column means, and when the data was downloaded |
 | `AGENTS.md` / `CLAUDE.md` | Instructions that AI agents read automatically when they open this folder |
 | `analysis/`, `outputs/` | Where your agent should save its code and results |
-| `tools/build_snapshot.py` | The script that downloaded the data, so anyone can rebuild it |
 
 Data: ClinicalTrials.gov, U.S. National Library of Medicine, via its public API. Made by Campbell Wolford (Cardiovascular Epidemiology Unit, University of Cambridge) for teaching.
