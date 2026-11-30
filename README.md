@@ -22,13 +22,15 @@ You try a research task yourself, then give the same task to an AI agent, then c
 
 There is no data in this repository. Finding it is part of the task.
 
-## The three rounds
+## The rounds
 
 **Round 1: you (10 minutes).** Answer the question without AI. Search, download, use Excel, code, etc. Note how far you got.
 
 **Round 2: your agent (10 minutes).** Ask your agent the same question. Ask it to make a plan first, and approve it going online when it asks.
 
 **Round 3: compare.** How far did each of you get? Does your agent agree with your result? Where do they differ, which is right, and how would you know? Did the agent decide anything without telling you? There is a checklist for this in [`tasks/3-compare.md`](tasks/3-compare.md).
+
+**Round 4: with a skill (take home).** Run the question again after giving your agent a written method to follow, and see what changes. See [`tasks/4-with-a-skill.md`](tasks/4-with-a-skill.md).
 
 Finished early? Try the [stretch question](tasks/stretch.md): do the parts of England with the most deaths from heart disease also host the most heart disease trials?
 
@@ -44,7 +46,8 @@ Whichever you use, set it to ask before it edits files, runs commands or goes on
 
 | Path | What it is |
 |---|---|
-| `tasks/` | The three rounds, one file each, and the stretch question |
+| `tasks/` | The rounds, one file each, and the stretch question |
+| `skills/clinicaltrials-gov/` | A skill: written instructions that teach an agent to query ClinicalTrials.gov properly, used in Round 4 |
 | `AGENTS.md` / `CLAUDE.md` | Instructions that tell an AI agent how to guide you through this |
 | `data/`, `analysis/`, `outputs/` | Empty. Your agent saves what it downloads, the code it writes, and its results here. |
 

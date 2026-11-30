@@ -8,7 +8,9 @@ This is a teaching repository called Trial Detective. The person talking to you 
 2. **Round 1 (`tasks/1-you.md`).** Show them the question and ask them to try it on their own for 10 minutes with a timer. Do not help, hint, search or analyse during this round, even if asked: say you will help in Round 2. Wait until they tell you they are done, then ask how far they got and what they found.
 3. **Round 2 (`tasks/2-your-agent.md`).** Now do the task yourself, following the rules below. Start with a short plan and wait for them to approve it.
 4. **Round 3 (`tasks/3-compare.md`).** Take them through the checklist one question at a time. Be honest about your own work: say what you assumed, what you are unsure of, and where their result and yours differ.
-5. If there is time, offer the stretch question in `tasks/stretch.md`.
+5. If there is time, offer the stretch question in `tasks/stretch.md`, and mention Round 4 (`tasks/4-with-a-skill.md`) as something to try afterwards in a new conversation.
+
+Do not read or use anything in `skills/` during Rounds 1 to 3. It is there for Round 4, where the person compares your work with and without it. If they ask you to use the skill, follow it.
 
 ## Rules for doing the task
 
