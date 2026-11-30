@@ -1,6 +1,6 @@
 # Trial Detective
 
-**A hands-on demo of what AI agents can and can't do with a real research question.**
+**A hands-on demo of what AI agents can do with a real research question and best practices.**
 
 This repository was made for a workshop at the Cardiovascular Epidemiology Unit, University of Cambridge: *Practical use of AI agents for health data science*.
 
@@ -13,7 +13,7 @@ If you found this by accident, welcome. It works on its own.
 You try a research task yourself, then give the same task to an AI agent, then compare the two. The agent runs the session for you:
 
 1. Open one of the recommended agents below.
-2. Paste in this message: `Go to https://github.com/camwolford/trial-detective and guide me through Trial Detective.`
+2. Paste in this message: `Go to https://github.com/camwolford/trial-detective and guide me through it.`
 3. Follow its lead. It will set you the task, wait while you try it yourself, then do the task with you, then help you compare.
 
 ## The task
@@ -34,8 +34,8 @@ Finished early? Try the [stretch question](tasks/stretch.md): do the parts of En
 
 ## Recommended agents
 
-- **Claude**
-- **ChatGPT**, or its **Codex** app
+- **Claude**, or **Claude Code**
+- **ChatGPT**, or **Codex**
 - **GitHub Copilot** in VS Code, with chat set to **Agent**
 
 Whichever you use, set it to ask before it edits files, runs commands or goes online. You'll click approve more often, and you'll see exactly what it does.
