@@ -112,6 +112,12 @@ For one specific condition, `AREA[Condition]"Heart Failure"` (4,492 studies) mat
 | `PrimaryCompletionDate`, `CompletionDate` | End of data collection for the primary outcome; end of the study | Often estimated |
 | `LastUpdatePostDate` | Last change to the record | Not a study event |
 
+**Old records have a start date but no date type.** Among cardiovascular trials, 15,880 have a `StartDate` and an empty `StartDateType`, nearly all from before the type was collected. Requiring `AREA[StartDateType]ACTUAL` silently drops them: it cuts UK cardiovascular trials started in 2006 from 76 to 10. To count trials that really started, exclude the estimates instead:
+
+```
+NOT AREA[StartDateType]ESTIMATED
+```
+
 Some dates are month-only (`2015-01`). `RANGE[2015-01-01,2015-12-31]` handles them correctly. For "trials started in year X" use `StartDate`, and either exclude or flag the current and future years because they are incomplete and partly estimated.
 
 Registration became expected by journals in 2005 and a legal requirement for many US trials from 2007. Counts before about 2008 reflect who chose to register as much as what research happened.
@@ -140,6 +146,8 @@ Read `totalCount`. URL-encode the parameters. With the helper:
 python scripts/ctgov.py count --type INTERVENTIONAL --mesh "Cardiovascular Diseases" --country "United Kingdom" --start 2015-01-01 2015-12-31
 python scripts/ctgov.py table --type INTERVENTIONAL --mesh "Cardiovascular Diseases" --countries "United Kingdom" "United States" Germany France China --years 2006 2025 --out data/counts.csv
 ```
+
+Add `--exclude-mesh "Multiple Myeloma"`, `--exclude-status WITHDRAWN` and `--started-only` (drops estimated start dates) to any command. With all three, UK cardiovascular trials started in 2025 go from 116 to 97.
 
 `table` also writes the worldwide total and the no-country count for each year, and a `.query.json` file with the exact filters and data timestamp.
 

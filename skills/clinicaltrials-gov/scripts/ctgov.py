@@ -2,6 +2,7 @@
 """Count and download ClinicalTrials.gov studies (API v2). Python 3 standard library only.
 
   python ctgov.py count --type INTERVENTIONAL --mesh "Cardiovascular Diseases" --country "United Kingdom" --start 2015-01-01 2015-12-31
+  python ctgov.py count ... --exclude-mesh "Multiple Myeloma" --exclude-status WITHDRAWN --started-only
   python ctgov.py table --type INTERVENTIONAL --mesh "Cardiovascular Diseases" --countries "United Kingdom" Germany --years 2006 2025 --out data/counts.csv
   python ctgov.py fetch --type INTERVENTIONAL --mesh "Cardiovascular Diseases" --start 2006-01-01 2025-12-31 --out data/studies.csv
 
@@ -61,6 +62,14 @@ def build_filter(a, country=None, start=None):
         parts.append(f"AREA[LeadSponsorClass]{a.sponsor_class}")
     if a.phase:
         parts.append(f"AREA[Phase]{a.phase}")
+    if a.exclude_mesh:
+        for term in a.exclude_mesh:
+            parts.append(f"NOT AREA[ConditionMeshTerm]{quote(term)}")
+    if a.exclude_status:
+        for status in a.exclude_status:
+            parts.append(f"NOT AREA[OverallStatus]{status}")
+    if a.started_only:
+        parts.append("NOT AREA[StartDateType]ESTIMATED")
     if a.advanced:
         parts.append(f"({a.advanced})")
     return " AND ".join(parts)
@@ -186,6 +195,9 @@ def main():
     common.add_argument("--sponsor-class", help="lead sponsor class, e.g. INDUSTRY")
     common.add_argument("--phase", help="e.g. PHASE3")
     common.add_argument("--date-field", default="StartDate", help="StartDate (default) or StudyFirstPostDate")
+    common.add_argument("--exclude-mesh", nargs="+", metavar="HEADING", help='MeSH headings to leave out, e.g. "Multiple Myeloma"')
+    common.add_argument("--exclude-status", nargs="+", metavar="STATUS", help="statuses to leave out, e.g. WITHDRAWN")
+    common.add_argument("--started-only", action="store_true", help="leave out studies whose start date is only an estimate (keeps old records with no date type)")
     common.add_argument("--advanced", help="extra filter.advanced expression, ANDed with the rest")
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
