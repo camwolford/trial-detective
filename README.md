@@ -2,52 +2,50 @@
 
 **A hands-on demo of what AI agents can and can't do with a real research question.**
 
-This repository was made for a workshop at the Cardiovascular Epidemiology Unit, University of Cambridge: *Practical use of AI agents for health data science*. It's for people who have used chatbots like ChatGPT but never an AI **agent**, a tool that can search for data, download it, write and run code, and check its own work on your computer.
+This repository was made for a workshop at the Cardiovascular Epidemiology Unit, University of Cambridge: *Practical use of AI agents for health data science*.
 
-If you found this by accident, welcome. Everything here works on its own.
+If you found this by accident, welcome. It works on its own.
 
-> **This is a teaching demo, not research.** It uses public data only. Never point an AI agent at confidential or identifiable data unless your organisation has approved it.
+> **This is a teaching demo, not research.**
 
-## The question
+## How this works
 
-> **How does the UK compare with the United States, Germany, France and China in running cardiovascular clinical trials over the last 20 years? Show me in a chart, and tell me what the data suggests about why.**
+You try a research task yourself, then give the same task to an AI agent, then compare the two. The agent runs the session for you:
 
-There is no data in this repository. Finding it is part of the job.
+1. Open one of the recommended agents below.
+2. Paste in this message: `Go to https://github.com/camwolford/trial-detective and guide me through Trial Detective.`
+3. Follow its lead. It will set you the task, wait while you try it yourself, then do the task with you, then help you compare.
 
-## How to play
+## The task
 
-**Round 1: you (15 minutes).** Answer the question without AI. Search, download, count, chart: whatever you can manage. Note how far you got.
+> **How has the UK compared with the United States, Germany, France and China in running cardiovascular clinical trials over the last 20 years? Show me in a chart, and tell me what the data suggests about any trends.**
 
-**Round 2: your agent (15 minutes).** Open this folder in your agent and ask it the same question in your own words. Ask it to make a plan first, and approve it going online when it asks.
+There is no data in this repository. Finding it is part of the task.
 
-**Then compare.** How far did each of you get? Does your agent agree with your neighbour's? Where they differ, which is right, and how would you know? What did the agent decide without telling you?
+## The three rounds
 
-Finished early? Try the stretch question in [`tasks/`](tasks/).
+**Round 1: you (10 minutes).** Answer the question without AI. Search, download, use Excel, code, etc. Note how far you got.
 
-## Get an agent (free options are fine)
+**Round 2: your agent (10 minutes).** Ask your agent the same question. Ask it to make a plan first, and approve it going online when it asks.
 
-| If you... | Use |
-|---|---|
-| already pay for Claude | the [Claude desktop app](https://claude.com/download), **Code** tab |
-| have (or make) a free ChatGPT account | the [Codex app](https://chatgpt.com/codex) |
-| have (or make) a free GitHub account | [VS Code](https://code.visualstudio.com) with **GitHub Copilot**, chat set to **Agent** |
+**Round 3: compare.** How far did each of you get? Does your agent agree with your result? Where do they differ, which is right, and how would you know? Did the agent decide anything without telling you? There is a checklist for this in [`tasks/3-compare.md`](tasks/3-compare.md).
 
-The free plans of Codex and Copilot have limited usage, which should be enough for this. Claude's free plan does not include its agent.
+Finished early? Try the [stretch question](tasks/stretch.md): do the parts of England with the most deaths from heart disease also host the most heart disease trials?
 
-Then:
+## Recommended agents
 
-1. Click the green **Code** button at the top of this page, then **Download ZIP**, and unzip it.
-2. Open the `trial-detective` folder in your agent.
-3. Set the agent to **ask before it edits files, runs commands or goes online**. You'll click approve more often, and you'll see exactly what it does.
+- **Claude**
+- **ChatGPT**, or its **Codex** app
+- **GitHub Copilot** in VS Code, with chat set to **Agent**
 
-The agent will write R or Python code, so it helps to have one of them installed.
+Whichever you use, set it to ask before it edits files, runs commands or goes online. You'll click approve more often, and you'll see exactly what it does.
 
 ## What's in here
 
 | Path | What it is |
 |---|---|
-| `tasks/` | The main question and a harder stretch question |
-| `AGENTS.md` / `CLAUDE.md` | Ground rules that AI agents read automatically when they open this folder |
+| `tasks/` | The three rounds, one file each, and the stretch question |
+| `AGENTS.md` / `CLAUDE.md` | Instructions that tell an AI agent how to guide you through this |
 | `data/`, `analysis/`, `outputs/` | Empty. Your agent saves what it downloads, the code it writes, and its results here. |
 
-Made by Campbell Wolford (Cardiovascular Epidemiology Unit, University of Cambridge) for teaching.
+Made by Campbell Wolford (Cardiovascular Epidemiology Unit, University of Cambridge) to show what working with an AI agent is like.
