@@ -45,8 +45,9 @@ Whichever you use, set it to ask before it edits files, runs commands or goes on
 | Path | What it is |
 |---|---|
 | `tasks/` | The rounds, one file each |
-| `skills/clinicaltrials-gov/` | A skill: written instructions that teach an agent to query ClinicalTrials.gov properly, used in Round 4 |
 | `AGENTS.md` / `CLAUDE.md` | Instructions that tell an AI agent how to guide you through this |
 | `data/`, `analysis/`, `outputs/` | Empty. Your agent saves what it downloads, the code it writes, and its results here. |
+
+The Round 4 skill (written instructions that teach an agent to query ClinicalTrials.gov properly) is kept on a [separate branch](https://github.com/camwolford/trial-detective/tree/round-4/skills/clinicaltrials-gov), so that your agent does not read it before Round 4.
 
 Made by Campbell Wolford (Cardiovascular Epidemiology Unit, University of Cambridge) to show what working with an AI agent is like.
