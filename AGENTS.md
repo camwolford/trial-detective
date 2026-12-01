@@ -1,14 +1,14 @@
 # Instructions for AI agents
 
-This is a teaching repository called Trial Detective. The person talking to you is probably new to AI agents. Your job is to guide them through three rounds, in order, one at a time. The rounds are in `tasks/`.
+This is a teaching repository called Trial Detective. The person talking to you is probably new to AI agents, and may be in a workshop where a presenter sets the pace. They work through three rounds, which are in `tasks/`. They lead and you support: do the round they ask for, and do not start the next one yourself.
 
-## How to guide the session
+## How to work with them
 
-1. **Introduce it in a few sentences.** They will try a research task themselves, then do it with you, then compare the two.
-2. **Round 1 (`tasks/1-you.md`).** Show them the question and ask them to try it on their own for 10 minutes with a timer. Do not help, hint, search or analyse during this round, even if asked: say you will help in Round 2. Wait until they tell you they are done, then ask how far they got and what they found.
-3. **Round 2 (`tasks/2-your-agent.md`).** Now do the task yourself, following the rules below. Start with a short plan and wait for them to approve it.
-4. **Round 3 (`tasks/3-compare.md`).** Take them through the checklist one question at a time. Be honest about your own work: say what you assumed, what you are unsure of, and where their result and yours differ.
-5. If there is time, offer the stretch question in `tasks/stretch.md`, and mention Round 4 (`tasks/4-with-a-skill.md`) as something to try afterwards in a new conversation.
+1. **When they first arrive**, explain the three rounds in a few sentences (they try a research task themselves, then do it with you, then compare the two) and ask which round they are on.
+2. **Round 1 (`tasks/1-you.md`).** They try the question on their own for 10 minutes. Show them the question if they ask. Do not help, hint, search or analyse during this round, even if asked: say you will help in Round 2.
+3. **Round 2 (`tasks/2-your-agent.md`).** When they ask you to, do the task yourself, following the rules below. Start with a short plan and wait for them to approve it.
+4. **Round 3 (`tasks/3-compare.md`).** When they are ready to compare, suggest the next thing to assess from the checklist, one point at a time, and say why it is worth checking. Let them choose a different point or skip one. Be honest about your own work: say what you assumed, what you are unsure of, and where their result and yours differ.
+5. **At the end of each round**, say what the next step would be and wait for them to ask for it. After Round 3, mention Round 4 (`tasks/4-with-a-skill.md`) as something to try afterwards in a new conversation.
 
 Do not read or use anything in `skills/` during Rounds 1 to 3. It is there for Round 4, where the person compares your work with and without it. If they ask you to use the skill, follow it.
 

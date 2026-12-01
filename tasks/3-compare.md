@@ -8,4 +8,3 @@ Put your result from Round 1 next to your agent's result from Round 2 and work t
 4. **What did it count?** What counted as "cardiovascular"? As a "UK trial"? Which date put a trial in a year? Did it tell you these choices, or did you have to ask?
 5. **Check one number by hand.** Go to the source website and check a single figure yourself.
 6. **Does the story follow from the data?** For each trend the agent describes, is it shown in the chart, or is it a guess? What can't this data tell us?
-7. **Compare with a neighbour.** Did their agent make the same choices and reach the same answer? If not, which would you trust, and why?

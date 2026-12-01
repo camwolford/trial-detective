@@ -1,6 +1,6 @@
 # Round 4: with a skill (take home)
 
-In Round 2 your agent worked out for itself how to use ClinicalTrials.gov. Some of its choices were good, some were lucky, and your neighbour's agent probably made different ones.
+In Round 2 your agent worked out for itself how to use ClinicalTrials.gov. Some of its choices were good, some were lucky, and another agent would probably have made different ones.
 
 A **skill** is a short set of written instructions that an agent reads before it starts, so it does a job the same careful way every time. This repository has one in [`skills/clinicaltrials-gov/`](../skills/clinicaltrials-gov/SKILL.md). It explains how to query the registry properly, what each field means, and what the data can't tell you. Open it and read it: it is plain text.
 

@@ -10,11 +10,11 @@ If you found this by accident, welcome. It works on its own.
 
 ## How this works
 
-You try a research task yourself, then give the same task to an AI agent, then compare the two. The agent runs the session for you:
+You try a research task yourself, then give the same task to an AI agent, then compare the two:
 
 1. Open one of the recommended agents below.
 2. Paste in this message: `Go to https://github.com/camwolford/trial-detective and guide me through it.`
-3. Follow its lead. It will set you the task, wait while you try it yourself, then do the task with you, then help you compare.
+3. Work through the rounds below at your own pace, or your presenter's. The agent knows the rounds: tell it which one you are on, and it will suggest what to look at next.
 
 ## The task
 
@@ -32,8 +32,6 @@ There is no data in this repository. Finding it is part of the task.
 
 **Round 4: with a skill (take home).** Run the question again after giving your agent a written method to follow, and see what changes. See [`tasks/4-with-a-skill.md`](tasks/4-with-a-skill.md).
 
-Finished early? Try the [stretch question](tasks/stretch.md): do the parts of England with the most deaths from heart disease also host the most heart disease trials?
-
 ## Recommended agents
 
 - **Claude**, or **Claude Code**
@@ -46,9 +44,9 @@ Whichever you use, set it to ask before it edits files, runs commands or goes on
 
 | Path | What it is |
 |---|---|
-| `tasks/` | The rounds, one file each, and the stretch question |
+| `tasks/` | The rounds, one file each |
 | `skills/clinicaltrials-gov/` | A skill: written instructions that teach an agent to query ClinicalTrials.gov properly, used in Round 4 |
-| `AGENTS.md` / `CLAUDE.md` | Instructions that tell an AI agent how to guide you through this |
+| `AGENTS.md` / `CLAUDE.md` | Instructions that tell an AI agent how to work with you on this |
 | `data/`, `analysis/`, `outputs/` | Empty. Your agent saves what it downloads, the code it writes, and its results here. |
 
 Made by Campbell Wolford (Cardiovascular Epidemiology Unit, University of Cambridge) to show what working with an AI agent is like.
