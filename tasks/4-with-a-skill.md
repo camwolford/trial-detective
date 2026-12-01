@@ -1,4 +1,4 @@
-# Round 4: with a skill (take home)
+# Round 4: with a skill
 
 In Round 2 your agent worked out for itself how to use ClinicalTrials.gov. Some of its choices were good, some were lucky, and another agent would probably have made different ones.
 
@@ -6,12 +6,13 @@ A **skill** is a short set of written instructions that an agent reads before it
 
 ## What to do
 
-1. Start a new conversation with your agent, so it doesn't remember Round 2.
-2. Ask it:
+Stay in the same conversation, so your agent can compare with what it did in Round 2.
 
-   > Read the skill in `skills/clinicaltrials-gov/` and use it to answer this: How has the UK compared with the United States, Germany, France and China in running cardiovascular clinical trials over the last 20 years? Show me in a chart, and tell me what the data suggests about any trends.
+1. Ask it:
 
-3. Compare the result with Round 2.
+   > Read the skill in `skills/clinicaltrials-gov/` and use it to answer the same question again. Then show me what changed from Round 2, and why.
+
+2. Compare the two results.
 
 ## What to look for
 

@@ -10,11 +10,11 @@ If you found this by accident, welcome. It works on its own.
 
 ## How this works
 
-You try a research task yourself, then give the same task to an AI agent, then compare the two:
+You try a research task yourself, then give the same task to an AI agent, then compare the two. The agent guides you through it:
 
 1. Open one of the recommended agents below.
 2. Paste in this message: `Go to https://github.com/camwolford/trial-detective and guide me through it.`
-3. Work through the rounds below at your own pace, or your presenter's. The agent knows the rounds: tell it which one you are on, and it will suggest what to look at next.
+3. Follow its lead. It takes you through the rounds below one at a time, waits for you between them, and suggests what to look at next.
 
 ## The task
 
@@ -30,7 +30,7 @@ There is no data in this repository. Finding it is part of the task.
 
 **Round 3: compare.** How far did each of you get? Does your agent agree with your result? Where do they differ, which is right, and how would you know? Did the agent decide anything without telling you? There is a checklist for this in [`tasks/3-compare.md`](tasks/3-compare.md).
 
-**Round 4: with a skill (take home).** Run the question again after giving your agent a written method to follow, and see what changes. See [`tasks/4-with-a-skill.md`](tasks/4-with-a-skill.md).
+**Round 4: with a skill.** In the same conversation, ask your agent to answer the question again using a written method, and see what changes. Do it if there is time, or at home. See [`tasks/4-with-a-skill.md`](tasks/4-with-a-skill.md).
 
 ## Recommended agents
 
@@ -46,7 +46,7 @@ Whichever you use, set it to ask before it edits files, runs commands or goes on
 |---|---|
 | `tasks/` | The rounds, one file each |
 | `skills/clinicaltrials-gov/` | A skill: written instructions that teach an agent to query ClinicalTrials.gov properly, used in Round 4 |
-| `AGENTS.md` / `CLAUDE.md` | Instructions that tell an AI agent how to work with you on this |
+| `AGENTS.md` / `CLAUDE.md` | Instructions that tell an AI agent how to guide you through this |
 | `data/`, `analysis/`, `outputs/` | Empty. Your agent saves what it downloads, the code it writes, and its results here. |
 
 Made by Campbell Wolford (Cardiovascular Epidemiology Unit, University of Cambridge) to show what working with an AI agent is like.
