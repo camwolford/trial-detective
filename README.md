@@ -34,13 +34,9 @@ There is no data in this repository. Finding it is part of the task.
 
 ## Recommended agents
 
-A free account is enough for any of these.
-
-- **Claude desktop app (recommended).** In Settings, then Capabilities, switch on code execution and file creation, and allow it to use the internet. Without that it cannot fetch the data. **Claude Code** also works if you have it.
-- **GitHub Copilot.** Install the VS Code desktop app and the GitHub Copilot extension, and set the chat to **Agent**.
-- **ChatGPT desktop app.** If it suggests switching to its work or coding mode (**Codex**), accept.
-
-If a setting is not where this says, ask the tool itself, for example "How do I let you run code and use the internet?".
+- **Claude Code**, in the Claude desktop app (recommended)
+- **GitHub Copilot** in VS Code, with the chat set to **Agent**
+- **ChatGPT** desktop app, in work or Codex mode
 
 Whichever you use, set it to ask before it edits files, runs commands or goes online. You'll click approve more often, and you'll see exactly what it does.
 
